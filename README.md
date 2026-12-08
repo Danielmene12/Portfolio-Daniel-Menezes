@@ -5,7 +5,7 @@
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danielmene12)
 
-**Estudante de Ciência da Computação | Desenvolvedor Back-End Python | Redes de Computadores**
+**Estudante de Ciência da Computação | Desenvolvedor Back-End Python | Redes de Computadores | Linux e Windows**
 
 São Paulo, Brasil
 
@@ -28,6 +28,7 @@ Atualmente participo de um projeto de extensão universitária da LigaBio, atuan
 | Linguagem | Python |
 | Back-End | Flask, APIs REST |
 | Redes | Fundamentos de redes de computadores, protocolos e infraestrutura |
+| Sistemas operacionais | Linux e Windows |
 | Desenvolvimento | Git, GitHub, programação orientada a objetos |
 | Práticas | Metodologias ágeis, trabalho em equipe, versionamento |
 | Inteligência Artificial | Engenharia de prompt, validação de resultados e IA aplicada |
