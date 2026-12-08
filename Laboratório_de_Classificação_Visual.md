@@ -37,6 +37,4 @@ Uma intervenção eficaz **garante** a equidade através de um comitê de curado
 3.  **Teste de Stress:** Exposição do modelo a casos reais fora do padrão de treinamento para capturar a falha de classificação.
 4.  **Reflexão Ética:** Análise técnica sobre como os dados impactam a vida real.
 
----
-link 
 *Atividade realizada para a disciplina de Inteligência Artificial e Sociedade - 2026.*
